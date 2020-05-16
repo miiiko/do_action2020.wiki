@@ -1,1 +1,4 @@
-Welcome to the do_action2020 wiki!
+# テーマ
+Snow Monkeyをベースに子テーマを作成する
+
+# プラグイン
