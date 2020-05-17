@@ -9,4 +9,5 @@ Snow Monkeyをベースに子テーマを作成する
 |[Snow Monkey Forms](https://ja.wordpress.org/plugins/snow-monkey-forms/)|お問合わせフォーム作成|
 |[Site Kit by Google](https://ja.wordpress.org/plugins/google-site-kit/)|Google Analytics など、サイトのアクセス解析用|
 |[UpdraftPlus Backup](https://ja.wordpress.org/plugins/updraftplus/)|定期自動バックアップ用|
-||セキュリティ|
+|[SiteGuard WP Plugin](https://ja.wordpress.org/plugins/siteguard/)|セキュリティ|
+|[Jetpack](https://ja.wordpress.org/plugins/jetpack/)|facebook連携 / xmlサイトマップ|
